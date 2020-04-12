@@ -37,3 +37,5 @@ All other languages can be set to false to be removed from possible server confi
 ### Configuration Allowances
 
 This setting modifies what bot settings can actually be modified by a server owner, any modified message will entirely disable the original embed message.
+
+Tickets are a very cool feature. Don't use them.
