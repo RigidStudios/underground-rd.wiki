@@ -38,8 +38,8 @@ Current most common types of SyntaxErrors:
 ***
 
 ### TypeError: Cannot read property '____' of ____
-If your second blank is `undefined`, you're in luck! Refer to [undefined]()
-Otherwise, it might be `null`, refer to [undefined]() but keep in mind that actions will only return null if they can't define the variable, they've been asked to and they've tried, but they haven't succeeded.
+If your second blank is `undefined`, you're in luck! Refer to [undefined](https://github.com/RigidStudios/underground-rd/wiki/Troubleshooting-Guide#undefined)
+Otherwise, it might be `null`, refer to [undefined](https://github.com/RigidStudios/underground-rd/wiki/Troubleshooting-Guide#undefined) but keep in mind that actions will only return null if they can't define the variable, they've been asked to and they've tried, but they haven't succeeded.
 
 If this is being used with **Loop Through List** or any **List** type actions, it means that the Item it is trying to get doesn't exist, likely because your list isn't long enough or simply is undefined.
 
