@@ -32,7 +32,7 @@ Sometimes your Script will return undefined to DBM, if you'd like to know _when_
 Current most common types of SyntaxErrors:
 1. `missing ) after argument list` - Check your Script, you forgot a ')', for more help with that, use a [Syntax Validator](https://esprima.org/demo/validate.html)
 2. `Unexpected token u in JSON at position 0` - In **Parse from Stored JSON**, you're trying to read from an undefined JSON, check the action, did you enter the variable name correctly? (This action does not want your inserted variable, it wants only the **name**) Did you even define the JSON? (Possible definers: **Read File**, **Store JSON From WebAPI**, **Parse From Stored JSON**)
-3. `Unexpected token '___'` refer to [quotes]()
+3. `Unexpected token '___'` refer to [quotes](https://github.com/RigidStudios/underground-rd/wiki/Troubleshooting-Guide#if-in-doubt-put-quotes-around-it-check-variablecheck-member-datacontrol-variable)
 4. `Unexpected identifier at` continue reading and refer to [unknown errors]().
 
 ***
