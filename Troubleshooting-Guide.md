@@ -12,8 +12,8 @@ If they are numbers, keep them as numbers. Also, don't ever use Equals Exactly u
 
 ### I've got an error, I don't know where it came from!
 There are two ways to go about diagnosing and fixing this:
-1. Put **Send Message to Console (Logs)** around all your actions, It'll stop after a certain log, the action directly after that is the guilty one. Now, refer to [quotes]()
-2. Go to your logs, read the error, specifically the end of each line, it will be `bot.js` for a while, the action you should be looking at will be the first non-`bot.js`, now, check that action, refer to [quotes]() again.
+1. Put **Send Message to Console (Logs)** around all your actions, It'll stop after a certain log, the action directly after that is the guilty one. Now, refer to [quotes](https://github.com/RigidStudios/underground-rd/wiki/Troubleshooting-Guide#if-in-doubt-put-quotes-around-it-check-variablecheck-member-datacontrol-variable)
+2. Go to your logs, read the error, specifically the end of each line, it will be `bot.js` for a while, the action you should be looking at will be the first non-`bot.js`, now, check that action, refer to [quotes](https://github.com/RigidStudios/underground-rd/wiki/Troubleshooting-Guide#if-in-doubt-put-quotes-around-it-check-variablecheck-member-datacontrol-variable) again.
 
 ***
 
